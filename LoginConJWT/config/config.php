@@ -1,0 +1,2 @@
+<?php
+define('JWT_SECRET', 'CLAVE_SUPER_SECRETA_123');
